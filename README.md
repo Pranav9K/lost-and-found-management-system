@@ -33,38 +33,3 @@ This application prioritizes security and spam prevention to ensure a safe user 
 * **HTTP Security:** Integrated `helmet.js` to secure Express apps by setting various HTTP headers and preventing common cross-site scripting (XSS) vulnerabilities.
 * **Media Management:** Automated image uploading and optimization via Cloudinary, keeping the primary database lightweight and fast.
 * **Contact & Response System:** Built-in messaging/response board allowing users to safely reach out to finders/owners.
-
-# How to Run the NITR Lost & Found Portal Locally
-
-Follow these steps to run the application on your own machine.
-
-### Step 1: Clone the Repository
-Open your terminal and clone the repository using the following commands:
-
-git clone https://github.com/yourusername/nitr-lost-and-found.git
-
-cd nitr-lost-and-found
-
-### Step 2: Install Dependencies
-Install all required Node modules by running:
-npm install
-
-### Step 3: Set Up Environment Variables
-Create a file named `.env` in the root folder of the project.
-Open the `.env` file and add the following configuration, replacing the placeholders with your actual keys:
-
-PORT=3019
-MONGO_URI=your_mongodb_connection_string
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
-EMAIL_USER=your_nodemailer_email
-EMAIL_PASS=your_nodemailer_password
-
-### Step 4: Start the Server
-Run the application using:
-npm start
-
-The server should now be running. Open your browser and go to:
-http://localhost:3019
-
