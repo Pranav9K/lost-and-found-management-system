@@ -1,4 +1,4 @@
-# 🔍 NITR Lost & Found Portal
+# NITR Lost & Found Portal
 
 [![Node.js](https://img.shields.io/badge/Node.js-Backend-green.svg)](https://nodejs.org/)
 [![Express.js](https://img.shields.io/badge/Express.js-Framework-lightgrey.svg)](https://expressjs.com/)
@@ -8,15 +8,15 @@
 
 **🔗 Live Website:** [https://nitrlostandfound.onrender.com](https://nitrlostandfound.onrender.com)
 
-## 📖 Project Overview
+## Project Overview
 A secure, full-stack **Lost & Found Web Application** built exclusively for the students and faculty of the **National Institute of Technology, Rourkela (NITR)**. 
 
 The platform provides a centralized, secure environment for the campus community to report lost items, post found belongings, and communicate to coordinate returns. By leveraging domain-restricted email authentication, the app ensures that only verified campus residents can access the database, maintaining privacy and trust.
 
-## 🎯 Motivation
+## Motivation
 On a large university campus, lost belongings (IDs, keys, electronics) are often reported in fragmented WhatsApp groups or physical notice boards, leading to low recovery rates and potential privacy risks. This project was built to solve that problem by creating a **centralized, searchable, and secure database** that streamlines the recovery process while protecting student identity.
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 This project is built using a modern **Node.js/Express** backend with a lightweight, fast vanilla JavaScript frontend.
 
 * **Frontend:** HTML5, CSS3, Vanilla JavaScript (Fully responsive & mobile-first).
@@ -25,7 +25,7 @@ This project is built using a modern **Node.js/Express** backend with a lightwei
 * **Image Hosting:** Cloudinary (via Multer middleware for secure image uploads).
 * **Authentication:** Custom OTP-based email authentication (Nodemailer).
 
-## 🔐 Key Features & Security 
+## Key Features & Security 
 This application prioritizes security and spam prevention to ensure a safe user experience:
 
 * **Domain-Restricted Auth:** Custom login system that strictly allows registration and access *only* via `@nitrkl.ac.in` email addresses using OTP verification. No passwords required.
